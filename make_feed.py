@@ -13,7 +13,7 @@ for f in sorted(glob.glob(os.path.join(root,'episodes','*.mp3')), reverse=True)[
     pub=datetime.datetime(d.year,d.month,d.day,6,45,tzinfo=datetime.timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')
     items.append(f"""<item><title>{html.escape(title)}</title><description>{html.escape(desc)}</description>
 <enclosure url="{BASE}/episodes/{day}.mp3" length="{os.path.getsize(f)}" type="audio/mpeg"/>
-<guid isPermaLink="false">briefing-{day}</guid><pubDate>{pub}</pubDate><itunes:duration>{int(dur)}</itunes:duration></item>""")
+<guid isPermaLink="false">briefing-{day}-{os.path.getsize(f)}</guid><pubDate>{pub}</pubDate><itunes:duration>{int(dur)}</itunes:duration></item>""")
 feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
 <channel><title>Le Briefing d'Andréa</title><link>{BASE}/</link><language>fr</language>
