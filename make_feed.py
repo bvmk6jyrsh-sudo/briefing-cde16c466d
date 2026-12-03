@@ -19,7 +19,7 @@ feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 <channel><title>Le Briefing d'Andréa</title><link>{BASE}/</link><language>fr</language>
 <description>Le briefing audio de chaque matin : monde, économie, Wall Street, culture.</description>
 <itunes:author>Claude</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
-<itunes:image href="{BASE}/cover.jpg"/><itunes:category text="News"/>
+<itunes:image href="{BASE}/cover-2.jpg"/><itunes:category text="News"/>
 {''.join(items)}
 </channel></rss>"""
 open(os.path.join(root,'feed.xml'),'w').write(feed); print('items',len(items))
