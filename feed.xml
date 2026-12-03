@@ -4,7 +4,7 @@
 <description>Le briefing audio de chaque matin : monde, économie, Wall Street, culture.</description>
 <itunes:author>Claude</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="https://bvmk6jyrsh-sudo.github.io/briefing-cde16c466d/cover.jpg"/><itunes:category text="News"/>
-<item><title>Briefing du vendredi 4 décembre</title><description>Bonjour Andréa ! Nous sommes le vendredi quatre décembre, il est sept heures cinquante. Ce soir, c&#x27;est jour de match pour le P S G ! Voici ton briefing.
+<item><title>Briefing du vendredi 4 décembre</title><description>Bonjour Andréa ! Nous sommes le vendredi quatre décembre. Ce soir, c&#x27;est jour de match pour le P S G ! Voici ton briefing.
 
 Et pour commencer, la question du quiz. Quelle est la plus ancienne Bourse du monde ? Réponse à la fin.
 La météo, à Luxembourg-Ville. Du brouillard au réveil : prudence sur la route. Ensuite, le ciel se dégage, avec du soleil cet après-midi. Un degré le matin, six degrés au maximum. Pas de pluie, et aucune alerte.
@@ -40,6 +40,6 @@ Pour finir, la phrase du jour, signée Warren Buffett : « Le prix, c&#x27;est c
 
 C&#x27;est vendredi, Andréa. Dernier effort avant le week-end. Bonne route, et excellente journée !
 </description>
-<enclosure url="https://bvmk6jyrsh-sudo.github.io/briefing-cde16c466d/episodes/2026-12-04.mp3" length="4152759" type="audio/mpeg"/>
-<guid isPermaLink="false">briefing-2026-12-04</guid><pubDate>Fri, 04 Dec 2026 06:45:00 +0000</pubDate><itunes:duration>296</itunes:duration></item>
+<enclosure url="https://bvmk6jyrsh-sudo.github.io/briefing-cde16c466d/episodes/2026-12-04.mp3" length="4139565" type="audio/mpeg"/>
+<guid isPermaLink="false">briefing-2026-12-04</guid><pubDate>Fri, 04 Dec 2026 06:45:00 +0000</pubDate><itunes:duration>295</itunes:duration></item>
 </channel></rss>
