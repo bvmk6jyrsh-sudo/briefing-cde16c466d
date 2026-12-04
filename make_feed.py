@@ -8,7 +8,7 @@ items=[]
 for f in sorted(glob.glob(os.path.join(root,'episodes','*.mp3')), reverse=True)[:60]:
     day=os.path.basename(f)[:-4]; d=datetime.date.fromisoformat(day)
     dur=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip())
-    title=f"Briefing du {JOURS[d.weekday()]} {d.day} {MOIS[d.month-1]}"
+    title=f"Morning Briefing – {d.strftime('%A')}, {d.strftime('%B')} {d.day}"
     txt=os.path.join(root,'episodes',day+'.txt'); desc=open(txt).read() if os.path.exists(txt) else title
     pub=datetime.datetime(d.year,d.month,d.day,6,45,tzinfo=datetime.timezone.utc).strftime('%a, %d %b %Y %H:%M:%S +0000')
     items.append(f"""<item><title>{html.escape(title)}</title><description>{html.escape(desc)}</description>
@@ -16,10 +16,10 @@ for f in sorted(glob.glob(os.path.join(root,'episodes','*.mp3')), reverse=True)[
 <guid isPermaLink="false">briefing-{day}-{os.path.getsize(f)}</guid><pubDate>{pub}</pubDate><itunes:duration>{int(dur)}</itunes:duration></item>""")
 feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
-<channel><title>Le Briefing d'Andréa</title><link>{BASE}/</link><language>en</language>
-<description>Le briefing audio de chaque matin : monde, économie, Wall Street, culture.</description>
+<channel><title>Andréa's Morning Briefing</title><link>{BASE}/</link><language>en</language>
+<description>Your audio briefing every morning: world news, economics, Wall Street, markets and culture.</description>
 <itunes:author>Claude</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
-<itunes:image href="{BASE}/cover-2.jpg"/><itunes:category text="News"/>
+<itunes:image href="{BASE}/cover-en.jpg"/><itunes:category text="News"/>
 {''.join(items)}
 </channel></rss>"""
 open(os.path.join(root,'feed.xml'),'w').write(feed); print('items',len(items))
