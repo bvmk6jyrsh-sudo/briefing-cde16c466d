@@ -16,10 +16,10 @@ for f in sorted(glob.glob(os.path.join(root,'episodes','*.mp3')), reverse=True)[
 <guid isPermaLink="false">briefing-{day}-{os.path.getsize(f)}</guid><pubDate>{pub}</pubDate><itunes:duration>{int(dur)}</itunes:duration></item>""")
 feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
-<channel><title>Andréa's Morning Briefing</title><link>{BASE}/</link><language>en</language>
+<channel><title>Andrea's Morning Briefing</title><link>{BASE}/</link><language>en</language>
 <description>Your audio briefing every morning: world news, economics, Wall Street, markets and culture.</description>
 <itunes:author>Claude</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
-<itunes:image href="{BASE}/cover-en.jpg"/><itunes:category text="News"/>
+<itunes:image href="{BASE}/cover-en2.jpg"/><itunes:category text="News"/>
 {''.join(items)}
 </channel></rss>"""
 open(os.path.join(root,'feed.xml'),'w').write(feed); print('items',len(items))
