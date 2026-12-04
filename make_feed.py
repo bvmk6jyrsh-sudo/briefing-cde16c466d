@@ -16,7 +16,7 @@ for f in sorted(glob.glob(os.path.join(root,'episodes','*.mp3')), reverse=True)[
 <guid isPermaLink="false">briefing-{day}-{os.path.getsize(f)}</guid><pubDate>{pub}</pubDate><itunes:duration>{int(dur)}</itunes:duration></item>""")
 feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
-<channel><title>Le Briefing d'Andréa</title><link>{BASE}/</link><language>fr</language>
+<channel><title>Le Briefing d'Andréa</title><link>{BASE}/</link><language>en</language>
 <description>Le briefing audio de chaque matin : monde, économie, Wall Street, culture.</description>
 <itunes:author>Claude</itunes:author><itunes:explicit>false</itunes:explicit><itunes:block>Yes</itunes:block>
 <itunes:image href="{BASE}/cover-2.jpg"/><itunes:category text="News"/>
